@@ -1,0 +1,42 @@
+# Arquivos de build e binários
+/[Bb]in/
+/[Oo]bj/
+/obj/
+/bin/
+
+# Arquivos de publicação
+/publish/
+
+# Arquivos de configuração local do .NET/EF
+*.db
+*.sqlite
+*.sqlite3
+*.User
+
+# Arquivos de ambiente do usuário
+# (exemplo: .env para React, ou arquivos de configuração específicos do ambiente de desenvolvimento)
+.env
+.env.*
+!.env.example
+
+# Arquivos de log
+*.log
+
+# Arquivos de dependências locais (geralmente para Node.js/React)
+node_modules/
+
+# Arquivos de secrets ou credenciais
+secrets.json
+
+# Arquivos de IDEs e editores
+# Visual Studio
+*.suo
+*.user
+*.userosscfg
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Outros
+Thumbs.db

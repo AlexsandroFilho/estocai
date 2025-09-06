@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("estocai")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+504606e3db322262c0bbd5b245783005fe5e1fb3")]
 [assembly: System.Reflection.AssemblyProductAttribute("estocai")]
 [assembly: System.Reflection.AssemblyTitleAttribute("estocai")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
