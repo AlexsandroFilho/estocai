@@ -51,11 +51,9 @@ namespace estocai.Migrations
                         .HasColumnType("datetime(6)");
 
                     b.Property<string>("Descricao")
-                        .IsRequired()
                         .HasColumnType("longtext");
 
                     b.Property<string>("Nome")
-                        .IsRequired()
                         .HasColumnType("longtext");
 
                     b.Property<decimal>("PrecoCusto")
@@ -64,8 +62,8 @@ namespace estocai.Migrations
                     b.Property<int>("QuantidadeEmEstoque")
                         .HasColumnType("int");
 
-                    b.Property<int>("UnidadeEmMedida")
-                        .HasColumnType("int");
+                    b.Property<string>("UnidadeEmMedida")
+                        .HasColumnType("longtext");
 
                     b.HasKey("Id");
 

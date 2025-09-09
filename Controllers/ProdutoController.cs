@@ -24,6 +24,17 @@ namespace estocai.Controllers
         [HttpPost]
         public async Task<IActionResult> AdicionaProduto(Produto produto)
         {
+
+            if (!ModelState.IsValid)
+            {
+                var errors = ModelState.Values.SelectMany(v => v.Errors);
+                foreach (var error in errors)
+                {
+                    Console.WriteLine($"Erro: {error.ErrorMessage}");
+                }
+                return BadRequest(ModelState);
+            }
+
             _context.Add(produto);
             await _context.SaveChangesAsync();
 
